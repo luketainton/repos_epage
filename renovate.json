@@ -1,7 +1,10 @@
 {
   "assignAutomerge": true,
   "assigneesFromCodeOwners": true,
-  "dependencyDashboardAutoclose": true,
+  "dependencyDashboard": {
+    "autoclose": true,
+    "osvVulnerabilitySummary": "all"
+  },
   "extends": ["config:recommended"],
   "ignorePaths": ["**/.archive/**", "**/.ARCHIVE/**"],
   "labels": ["type/dependencies"],
@@ -12,7 +15,6 @@
   "semanticCommitScope": "deps",
   "semanticCommitType": "build",
   "osvVulnerabilityAlerts": true,
-  "dependencyDashboardOSVVulnerabilitySummary": "all",
   "vulnerabilityAlerts": {
     "commitMessagePrefix": "build(security): ",
     "enabled": true,
